@@ -1,0 +1,5 @@
+model,feature_layer,weight_tensors,batchnorm_moving_statistics,max_abs_difference,trainable_backbone_weights
+ResNet50,avg_pool,318,106,0.0,0
+ResNet101,avg_pool,624,208,0.0,0
+EfficientNetB0,top_dropout,312,98,0.0,0
+VGG16,fc2,30,0,0.0,0

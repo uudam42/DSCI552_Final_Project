@@ -1,7 +1,0 @@
-{
-  "model": "ResNet101",
-  "best_epoch": 28,
-  "val_accuracy_logged_at_best_epoch": 0.9249296188354492,
-  "val_accuracy_recomputed_from_checkpoint": 0.9249296215201752,
-  "checkpoint_restoration_ok": true
-}

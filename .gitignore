@@ -2,44 +2,26 @@
 Data/
 *.pdf
 
-# Generated data, image caches and model weights
-data_prepared/
-*.npz
-checkpoints/**/*.keras
-checkpoints/_smoke/
+# Generated during training and evaluation
+checkpoints/
+cache/
 
-# Smoke-test outputs, console logs and local archives
-results/*_smoke/
-results/*_smoke.csv
-logs/*smoke*
-logs/*.out
-dist/
-*.zip
-*.html
+# Local only: full backup of the development project and the submission copy with student ID
+local_backup/
+local_submission/
 
-# Python and Jupyter
+# Python, Jupyter and environments
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-.pytest_cache/
-
-# Virtual environments
 .venv/
 venv/
-env/
 
-# Credentials and tokens
+# Credentials, OS and editor files
 .env
-.env.*
 *.pem
 *.key
-credentials*.json
-*.token
-
-# Editors, OS files, scratchpads and assistant transcripts
 .DS_Store
 .vscode/
 .idea/
-scratchpad/
 .claude/
-*.jsonl
