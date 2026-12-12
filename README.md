@@ -59,9 +59,3 @@ weights.
 - `results/predictions/`: predicted class probabilities for every image, model and split
 - `results/metrics.csv`: precision, recall, F1, AUC and accuracy for every model and split
 - `results/backbone_check.csv`: comparison of the trained backbones with the ImageNet weights
-
-## AI assistance
-
-This project was completed with extensive help from an AI coding assistant (Claude Code, by Anthropic). Following my
-instructions, it wrote most of the code, ran the experiments and drafted the text of the notebook and this README.
-All reported results come from running the code on the dataset.
