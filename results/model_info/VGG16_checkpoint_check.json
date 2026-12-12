@@ -1,0 +1,7 @@
+{
+  "model": "VGG16",
+  "best_epoch": 33,
+  "val_accuracy_logged_at_best_epoch": 0.9121050834655762,
+  "val_accuracy_recomputed_from_checkpoint": 0.9121050985298718,
+  "checkpoint_restoration_ok": true
+}

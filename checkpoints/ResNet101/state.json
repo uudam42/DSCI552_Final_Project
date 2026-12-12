@@ -1,0 +1,12 @@
+{
+  "model": "ResNet101",
+  "epochs_completed": 38,
+  "best_epoch": 28,
+  "best_val_error": 0.07507038116455078,
+  "best_val_loss": 0.2314995527267456,
+  "train_seconds": 4579.229271411896,
+  "finished": true,
+  "stop_reason": "early_stopping (no improvement for 10 epochs after epoch 28)",
+  "backbone_fingerprint_imagenet": "b1ec7c7ccdbcc4be4fe9aff0b7d8b4267ff5f698ea28f96cf2a40aa0806afcc8",
+  "resumed_at_epochs": []
+}

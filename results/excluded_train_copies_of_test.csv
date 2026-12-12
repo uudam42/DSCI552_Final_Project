@@ -1,0 +1,54 @@
+filepath,label,label_index,source_split,file_bytes,readable,error,format,mode,width,height,md5,phash
+seg_train/buildings/4634.jpg,buildings,0,train,12110,True,,JPEG,RGB,150,150,25ea15ceafd51672152b5494d82678e0,dcd56728982aa7a9
+seg_train/desert/Desert-Train (105).jpeg,desert,1,train,5539,True,,JPEG,RGB,275,183,ca18766b8b0878a269aae5a4d9ca3748,b8c2c73ce28baae2
+seg_train/desert/Desert-Train (1142).jpeg,desert,1,train,5422,True,,JPEG,RGB,275,183,e91f54e4f74ab1c65f3a008c2e31c844,c16b35945e0797b1
+seg_train/desert/Desert-Train (18).jpeg,desert,1,train,3799,True,,JPEG,RGB,355,142,14af4b629db98a0b7ec86f699e11f498,87f8811f609f9c0f
+seg_train/desert/Desert-Train (1824).jpeg,desert,1,train,5886,True,,JPEG,RGB,284,177,b2be86115d981b91980085b46a120f4a,b4c7b9a34ed13309
+seg_train/desert/Desert-Train (1851).jpeg,desert,1,train,6658,True,,JPEG,RGB,275,183,f61a8e94bdaf37db3a101cfedf9c5e79,c9f6865961269ec9
+seg_train/desert/Desert-Train (1862).jpeg,desert,1,train,2726,True,,JPEG,RGB,300,168,f6f600815ca87a4f7cecd5d198270cbc,c6c684443a7bd3ad
+seg_train/desert/Desert-Train (1872).jpeg,desert,1,train,5069,True,,JPEG,RGB,275,183,5f4e86145a3e455dcd41b8e617a9c232,c5d2255a6d239e69
+seg_train/desert/Desert-Train (1880).jpeg,desert,1,train,7559,True,,JPEG,RGB,299,169,9c5514e75799bef4438db475d08fe7db,8a838cc5e4eaf0f3
+seg_train/desert/Desert-Train (1923).jpeg,desert,1,train,5542,True,,JPEG,RGB,276,183,818e28c1581360e3a158ace318e8f6a8,90de06f008cecbfb
+seg_train/desert/Desert-Train (1925).jpeg,desert,1,train,2758,True,,JPEG,RGB,299,168,80f8ec07af2714f78ff0e48aaaa97f34,c6c684443a7bd3ad
+seg_train/desert/Desert-Train (1965).jpeg,desert,1,train,9006,True,,JPEG,RGB,343,147,469fec3f506210c2d0bcca2046a854ac,90838d68caafe13f
+seg_train/desert/Desert-Train (1979).jpeg,desert,1,train,3433,True,,JPEG,RGB,300,168,24aef87a191cf740e3b61ac70ba97d6b,c4d57b2f00f0e43b
+seg_train/desert/Desert-Train (1992).jpeg,desert,1,train,9839,True,,JPEG,RGB,294,171,9bb7d3959a5c11d292a7bb6b31a82a47,d0466cc8cacd873f
+seg_train/desert/Desert-Train (308).jpeg,desert,1,train,3681,True,,JPEG,RGB,275,183,5abf1ac8f752ead6c1a704dd81a72452,984967b1884e77b9
+seg_train/desert/Desert-Train (317).jpeg,desert,1,train,3305,True,,JPEG,RGB,183,275,20facb476e234a3b70d1ee975a441800,c12a556a9dda25da
+seg_train/desert/Desert-Train (351).jpeg,desert,1,train,5580,True,,JPEG,RGB,190,266,c813e048b914d2b0b3ceb34590f57516,81e7be98c2473c3c
+seg_train/desert/Desert-Train (403).jpeg,desert,1,train,9454,True,,JPEG,RGB,275,183,800383605f285fdf1886d5b746937436,a70c725b7b0d2785
+seg_train/desert/Desert-Train (442).jpeg,desert,1,train,6917,True,,JPEG,RGB,275,183,b055ac0e5b6303afd50710fa392548ec,c6ec7e1217d5e121
+seg_train/desert/Desert-Train (469).jpeg,desert,1,train,5016,True,,JPEG,RGB,299,168,99fbdd93b8b76b4f92761a7c323618ba,9399c84c64f1f3e4
+seg_train/desert/Desert-Train (480).jpeg,desert,1,train,3998,True,,JPEG,RGB,361,139,6b4a20e5aec3080b181193fd8f5ae1ad,8996f779209ba652
+seg_train/desert/Desert-Train (500).jpeg,desert,1,train,13980,True,,JPEG,RGB,275,183,bf1857d0398d2613984d1d3b085ffabe,c02b1b4c6dc3b63e
+seg_train/desert/Desert-Train (512).jpeg,desert,1,train,8510,True,,JPEG,RGB,224,225,98624dc238fbc8a6dcc7a4dd878c449c,ccb127330daf7e02
+seg_train/desert/Desert-Train (527).jpeg,desert,1,train,10348,True,,JPEG,RGB,275,183,5a21b897ccbf46190e908cd912b2f334,d0de1f0f3063f223
+seg_train/desert/Desert-Train (541).jpeg,desert,1,train,12394,True,,JPEG,RGB,286,176,02ed176c67fb493a599756ebcb8418b2,8e665b1f27e6a308
+seg_train/desert/Desert-Train (542).jpeg,desert,1,train,10831,True,,JPEG,RGB,300,168,57897d3a1c54fe0ebf76e25715567c12,98912650e5bd1f5b
+seg_train/desert/Desert-Train (639).jpeg,desert,1,train,3721,True,,JPEG,RGB,275,183,dd14c1f737ede5c91dd015b8f5418511,948e624bd93351dd
+seg_train/desert/Desert-Train (641).jpeg,desert,1,train,4837,True,,JPEG,RGB,259,194,452faa7f23b3349fd287311b808211cd,9082c1e976733b9d
+seg_train/desert/Desert-Train (652).jpeg,desert,1,train,5634,True,,JPEG,RGB,346,146,05dd019453cdf19412b5b6d38c3e8b4d,84b4461f7f85332d
+seg_train/desert/Desert-Train (720).jpeg,desert,1,train,3305,True,,JPEG,RGB,183,275,20facb476e234a3b70d1ee975a441800,c12a556a9dda25da
+seg_train/desert/Desert-Train (731).jpeg,desert,1,train,3721,True,,JPEG,RGB,275,183,dd14c1f737ede5c91dd015b8f5418511,948e624bd93351dd
+seg_train/desert/Desert-Train (743).jpeg,desert,1,train,3998,True,,JPEG,RGB,361,139,6b4a20e5aec3080b181193fd8f5ae1ad,8996f779209ba652
+seg_train/desert/Desert-Train (750).jpeg,desert,1,train,8410,True,,JPEG,RGB,285,177,aa5c7f8e5bb959dc4577f9b671ede99c,c0e935015aff255e
+seg_train/desert/Desert-Train (767).jpeg,desert,1,train,3949,True,,JPEG,RGB,293,172,43313dd27c798e0deb6af5568b6bac15,ff6800ff201fe780
+seg_train/desert/Desert-Train (818).jpeg,desert,1,train,7578,True,,JPEG,RGB,299,168,a64b9d26173eca642c1313f4dcc9f544,92d37d048ee17b19
+seg_train/desert/Desert-Train (821).jpeg,desert,1,train,4976,True,,JPEG,RGB,265,190,73d5c744b3ae3182787485cd150ed5d3,d585bd17a4df8106
+seg_train/desert/Desert-Train (835).jpeg,desert,1,train,9925,True,,JPEG,RGB,275,183,1f9881cd92d8c2fc86abf115c0209229,99ec6eb35a28361a
+seg_train/desert/Desert-Train (894).jpeg,desert,1,train,3681,True,,JPEG,RGB,275,183,5abf1ac8f752ead6c1a704dd81a72452,984967b1884e77b9
+seg_train/desert/Desert-Train (949).jpeg,desert,1,train,7547,True,,JPEG,RGB,265,190,91c1fbeb579c705b0303c253da95d54b,919eac412f3ff007
+seg_train/desert/Desert-Train (956).jpeg,desert,1,train,7168,True,,JPEG,RGB,275,183,d29c1e6f98ff0e43fb9a7eb2b4e47b4e,c6ec7e1217d5e121
+seg_train/desert/Desert-Train (968).jpeg,desert,1,train,9711,True,,JPEG,RGB,276,183,b5273eed68a692fcde850935f210b5e4,979fcd217012fce0
+seg_train/desert/Desert-Train (992).jpeg,desert,1,train,4780,True,,JPEG,RGB,265,190,1b9f5736e2362b15dde8a367bbb0749b,fcfce3230848e86b
+seg_train/forest/11447.jpg,forest,2,train,24074,True,,JPEG,RGB,150,150,7d0d84230e7427e3c5308cc23d5b5124,d8c95554a065e56f
+seg_train/forest/15657.jpg,forest,2,train,18809,True,,JPEG,RGB,150,150,b1d681429db12d50c411d0dee7877a60,cd1c7c3245edb344
+seg_train/forest/18807.jpg,forest,2,train,18809,True,,JPEG,RGB,150,150,b1d681429db12d50c411d0dee7877a60,cd1c7c3245edb344
+seg_train/forest/5219.jpg,forest,2,train,22656,True,,JPEG,RGB,150,150,9e50cc985020ac41031633f3e9c371de,aca5a6ce5e43c866
+seg_train/forest/8394.jpg,forest,2,train,22238,True,,JPEG,RGB,150,150,bc750011d82ab4482623adc972cc6bce,c0979739c9690db6
+seg_train/forest/9419.jpg,forest,2,train,24890,True,,JPEG,RGB,150,150,76fb71fcdd49c596c1e0427cf9f53a65,bccebdc0e5032965
+seg_train/glacier/5505.jpg,glacier,3,train,18373,True,,JPEG,RGB,150,150,d7bf0ea80c83cf600d41c49cb0aaa47a,820f4f43f7f6c181
+seg_train/mountain/14341.jpg,mountain,4,train,19304,True,,JPEG,RGB,150,150,bd01397f1ce438685add3fc2797599e1,93f17382e4d64479
+seg_train/mountain/8373.jpg,mountain,4,train,13691,True,,JPEG,RGB,150,150,52f8cf7c360b29a3090fb7e397b32d71,87ba50679f15aac1
+seg_train/street/10408.jpg,street,6,train,18058,True,,JPEG,RGB,150,150,c3f019c19c210d24461bbb8a247a101e,f4cae178cad0d8b1
+seg_train/street/5321.jpg,street,6,train,16997,True,,JPEG,RGB,150,150,6a2394430afde12450df31392b3faa5b,ceb09d0e33e7704c

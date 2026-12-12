@@ -1,0 +1,204 @@
+md5,source_split,label,filepath
+007ce6dc6fc69e7dec85b72ee7a58890,train,desert,seg_train/desert/Desert-Train (1153).jpeg
+007ce6dc6fc69e7dec85b72ee7a58890,train,desert,seg_train/desert/Desert-Train (488).jpeg
+00af38564ebbaae3acc17b329acb74e7,train,desert,seg_train/desert/Desert-Train (1223).jpeg
+00af38564ebbaae3acc17b329acb74e7,train,desert,seg_train/desert/Desert-Train (475).jpeg
+01a2d860f3d466309905d5d105693b95,train,desert,seg_train/desert/Desert-Train (1176).jpeg
+01a2d860f3d466309905d5d105693b95,train,desert,seg_train/desert/Desert-Train (405).jpeg
+02ed176c67fb493a599756ebcb8418b2,test,desert,seg_test/desert/Desert-Valid (68).jpeg
+02ed176c67fb493a599756ebcb8418b2,train,desert,seg_train/desert/Desert-Train (541).jpeg
+04a88ec1f79fe44897da968c7cb814b2,train,desert,seg_train/desert/Desert-Train (1046).jpeg
+04a88ec1f79fe44897da968c7cb814b2,train,desert,seg_train/desert/Desert-Train (164).jpeg
+067dac9243a0e14f356ad50ecdeefb60,train,desert,seg_train/desert/Desert-Train (1).jpeg
+067dac9243a0e14f356ad50ecdeefb60,train,desert,seg_train/desert/Desert-Train (659).jpeg
+0927a7e243d1c55b5c3f90ea6357d1f6,train,desert,seg_train/desert/Desert-Train (1252).jpeg
+0927a7e243d1c55b5c3f90ea6357d1f6,train,desert,seg_train/desert/Desert-Train (528).jpeg
+0ac4dcfd8cc317b1ad9452bcfc8e94e0,train,desert,seg_train/desert/Desert-Train (231).jpeg
+0ac4dcfd8cc317b1ad9452bcfc8e94e0,train,desert,seg_train/desert/Desert-Train (724).jpeg
+0b1d726a4b1a24bf2dfebfb3508bcdb4,train,desert,seg_train/desert/Desert-Train (179).jpeg
+0b1d726a4b1a24bf2dfebfb3508bcdb4,train,desert,seg_train/desert/Desert-Train (920).jpeg
+0b425690368e341777a1d5ee3aef3e1e,train,sea,seg_train/sea/19255.jpg
+0b425690368e341777a1d5ee3aef3e1e,train,sea,seg_train/sea/7872.jpg
+0d47220eff59b28ed3a305eb5dc407dd,train,desert,seg_train/desert/Desert-Train (1009).jpeg
+0d47220eff59b28ed3a305eb5dc407dd,train,desert,seg_train/desert/Desert-Train (345).jpeg
+0d4ed5c1e141e290fe9c9a5b133378e1,train,desert,seg_train/desert/Desert-Train (494).jpeg
+0d4ed5c1e141e290fe9c9a5b133378e1,train,desert,seg_train/desert/Desert-Train (994).jpeg
+0da345650bcd767653c0166cae88a577,train,desert,seg_train/desert/Desert-Train (1173).jpeg
+0da345650bcd767653c0166cae88a577,train,desert,seg_train/desert/Desert-Train (506).jpeg
+0e1ff2651ce5f2b2b435adc3704f5da8,train,glacier,seg_train/glacier/8191.jpg
+0e1ff2651ce5f2b2b435adc3704f5da8,train,mountain,seg_train/mountain/16696.jpg
+0eb91d74e10cfe4f009d9369b2dab545,train,desert,seg_train/desert/Desert-Train (491).jpeg
+0eb91d74e10cfe4f009d9369b2dab545,train,desert,seg_train/desert/Desert-Train (877).jpeg
+11359e45607f80e6b267bd36d9d4136e,train,desert,seg_train/desert/Desert-Train (1212).jpeg
+11359e45607f80e6b267bd36d9d4136e,train,desert,seg_train/desert/Desert-Train (505).jpeg
+14af4b629db98a0b7ec86f699e11f498,test,desert,seg_test/desert/Desert-Test (85).jpeg
+14af4b629db98a0b7ec86f699e11f498,train,desert,seg_train/desert/Desert-Train (18).jpeg
+1b9f5736e2362b15dde8a367bbb0749b,test,desert,seg_test/desert/Desert-Valid (6).jpeg
+1b9f5736e2362b15dde8a367bbb0749b,train,desert,seg_train/desert/Desert-Train (992).jpeg
+1d6e19efb921141723262d248a0994b7,train,desert,seg_train/desert/Desert-Train (335).jpeg
+1d6e19efb921141723262d248a0994b7,train,desert,seg_train/desert/Desert-Train (941).jpeg
+1f9881cd92d8c2fc86abf115c0209229,test,desert,seg_test/desert/Desert-Valid (298).jpeg
+1f9881cd92d8c2fc86abf115c0209229,train,desert,seg_train/desert/Desert-Train (835).jpeg
+20facb476e234a3b70d1ee975a441800,test,desert,seg_test/desert/Desert-Valid (300).jpeg
+20facb476e234a3b70d1ee975a441800,train,desert,seg_train/desert/Desert-Train (317).jpeg
+20facb476e234a3b70d1ee975a441800,train,desert,seg_train/desert/Desert-Train (720).jpeg
+21e9064beb463519f19c5d11182d7510,train,desert,seg_train/desert/Desert-Train (375).jpeg
+21e9064beb463519f19c5d11182d7510,train,desert,seg_train/desert/Desert-Train (765).jpeg
+24aef87a191cf740e3b61ac70ba97d6b,test,desert,seg_test/desert/Desert-Test (79).jpeg
+24aef87a191cf740e3b61ac70ba97d6b,train,desert,seg_train/desert/Desert-Train (1979).jpeg
+25ea15ceafd51672152b5494d82678e0,test,street,seg_test/street/21170.jpg
+25ea15ceafd51672152b5494d82678e0,train,buildings,seg_train/buildings/4634.jpg
+28f4299b6d24e4fe0edd34ca3614acd0,train,desert,seg_train/desert/Desert-Train (297).jpeg
+28f4299b6d24e4fe0edd34ca3614acd0,train,desert,seg_train/desert/Desert-Train (845).jpeg
+2ae38911a2006f58fe5aa8e3d3a8cf99,train,mountain,seg_train/mountain/7037.jpg
+2ae38911a2006f58fe5aa8e3d3a8cf99,train,sea,seg_train/sea/6337.jpg
+2eb373f3de02fc407194ada1b49f35c4,train,desert,seg_train/desert/Desert-Train (114).jpeg
+2eb373f3de02fc407194ada1b49f35c4,train,desert,seg_train/desert/Desert-Train (1189).jpeg
+3116901803218ed9ea9e0dae6d828be3,train,desert,seg_train/desert/Desert-Train (271).jpeg
+3116901803218ed9ea9e0dae6d828be3,train,desert,seg_train/desert/Desert-Train (741).jpeg
+336ff282d3c3e4321e1a1629140a8548,train,street,seg_train/street/17693.jpg
+336ff282d3c3e4321e1a1629140a8548,train,street,seg_train/street/7618.jpg
+3afd045a84e4ca42ff5f6d21b5d2e885,train,desert,seg_train/desert/Desert-Train (224).jpeg
+3afd045a84e4ca42ff5f6d21b5d2e885,train,desert,seg_train/desert/Desert-Train (706).jpeg
+3cf13c7b9be63ddb8730b27c941efc2c,train,desert,seg_train/desert/Desert-Train (1224).jpeg
+3cf13c7b9be63ddb8730b27c941efc2c,train,desert,seg_train/desert/Desert-Train (531).jpeg
+3d9b861a96cd03baa559be30bc556aac,train,glacier,seg_train/glacier/10234.jpg
+3d9b861a96cd03baa559be30bc556aac,train,mountain,seg_train/mountain/7654.jpg
+3e1505c946efccbf8e4742bbc4c2185d,train,desert,seg_train/desert/Desert-Train (1139).jpeg
+3e1505c946efccbf8e4742bbc4c2185d,train,desert,seg_train/desert/Desert-Train (151).jpeg
+40be514c270413db4633722eccf50030,train,buildings,seg_train/buildings/5069.jpg
+40be514c270413db4633722eccf50030,train,street,seg_train/street/2764.jpg
+42d97e3a4a6d527de8f456af8a26ff1f,train,desert,seg_train/desert/Desert-Train (310).jpeg
+42d97e3a4a6d527de8f456af8a26ff1f,train,desert,seg_train/desert/Desert-Train (825).jpeg
+43313dd27c798e0deb6af5568b6bac15,test,desert,seg_test/desert/Desert-Valid (293).jpeg
+43313dd27c798e0deb6af5568b6bac15,train,desert,seg_train/desert/Desert-Train (767).jpeg
+45f7df9c13a800a3f2b9027237f0f648,train,desert,seg_train/desert/Desert-Train (1138).jpeg
+45f7df9c13a800a3f2b9027237f0f648,train,desert,seg_train/desert/Desert-Train (472).jpeg
+469fec3f506210c2d0bcca2046a854ac,test,desert,seg_test/desert/Desert-Valid (15).jpeg
+469fec3f506210c2d0bcca2046a854ac,train,desert,seg_train/desert/Desert-Train (1965).jpeg
+4f5eac4927db3c0c2787dd7bb17167e7,train,desert,seg_train/desert/Desert-Train (222).jpeg
+4f5eac4927db3c0c2787dd7bb17167e7,train,desert,seg_train/desert/Desert-Train (717).jpeg
+4f83fb1b1424ab85e383257c4253f695,train,desert,seg_train/desert/Desert-Train (1846).jpeg
+4f83fb1b1424ab85e383257c4253f695,train,desert,seg_train/desert/Desert-Train (753).jpeg
+57897d3a1c54fe0ebf76e25715567c12,test,desert,seg_test/desert/Desert-Valid (69).jpeg
+57897d3a1c54fe0ebf76e25715567c12,train,desert,seg_train/desert/Desert-Train (542).jpeg
+5a21b897ccbf46190e908cd912b2f334,test,desert,seg_test/desert/Desert-Valid (60).jpeg
+5a21b897ccbf46190e908cd912b2f334,train,desert,seg_train/desert/Desert-Train (527).jpeg
+5abf1ac8f752ead6c1a704dd81a72452,test,desert,seg_test/desert/Desert-Test (3).jpeg
+5abf1ac8f752ead6c1a704dd81a72452,train,desert,seg_train/desert/Desert-Train (308).jpeg
+5abf1ac8f752ead6c1a704dd81a72452,train,desert,seg_train/desert/Desert-Train (894).jpeg
+5bd5f52f2218800446614eb2e04cd5c2,train,desert,seg_train/desert/Desert-Train (361).jpeg
+5bd5f52f2218800446614eb2e04cd5c2,train,desert,seg_train/desert/Desert-Train (978).jpeg
+6484e0723374a04aefc680963a9fed6a,train,glacier,seg_train/glacier/16827.jpg
+6484e0723374a04aefc680963a9fed6a,train,mountain,seg_train/mountain/15770.jpg
+6b4a20e5aec3080b181193fd8f5ae1ad,test,desert,seg_test/desert/Desert-Test (94).jpeg
+6b4a20e5aec3080b181193fd8f5ae1ad,train,desert,seg_train/desert/Desert-Train (480).jpeg
+6b4a20e5aec3080b181193fd8f5ae1ad,train,desert,seg_train/desert/Desert-Train (743).jpeg
+6c9f5beb05e1e960f318c1244a2b8c0a,train,desert,seg_train/desert/Desert-Train (427).jpeg
+6c9f5beb05e1e960f318c1244a2b8c0a,train,desert,seg_train/desert/Desert-Train (870).jpeg
+72d12978ff857042db541a4f38748f2a,train,desert,seg_train/desert/Desert-Train (1021).jpeg
+72d12978ff857042db541a4f38748f2a,train,desert,seg_train/desert/Desert-Train (538).jpeg
+73d5c744b3ae3182787485cd150ed5d3,test,desert,seg_test/desert/Desert-Valid (149).jpeg
+73d5c744b3ae3182787485cd150ed5d3,train,desert,seg_train/desert/Desert-Train (821).jpeg
+75a34259418329cd40350d5b4315d89f,train,desert,seg_train/desert/Desert-Train (1831).jpeg
+75a34259418329cd40350d5b4315d89f,train,desert,seg_train/desert/Desert-Train (913).jpeg
+7862c9e59b6bfffb99dfac709b66fd5a,train,desert,seg_train/desert/Desert-Train (294).jpeg
+7862c9e59b6bfffb99dfac709b66fd5a,train,desert,seg_train/desert/Desert-Train (847).jpeg
+79194d33b39fa7967fdd7694523f331e,train,desert,seg_train/desert/Desert-Train (473).jpeg
+79194d33b39fa7967fdd7694523f331e,train,desert,seg_train/desert/Desert-Train (703).jpeg
+7dc4f26bc1d928c51ee33933cccd8322,train,desert,seg_train/desert/Desert-Train (1903).jpeg
+7dc4f26bc1d928c51ee33933cccd8322,train,desert,seg_train/desert/Desert-Train (793).jpeg
+801ab013aacc634a77a3934138cf6c07,train,desert,seg_train/desert/Desert-Train (633).jpeg
+801ab013aacc634a77a3934138cf6c07,train,desert,seg_train/desert/Desert-Train (746).jpeg
+818e28c1581360e3a158ace318e8f6a8,test,desert,seg_test/desert/Desert-Test (62).jpeg
+818e28c1581360e3a158ace318e8f6a8,train,desert,seg_train/desert/Desert-Train (1923).jpeg
+8232cec4bb6073b19a6b4333a4ed68b1,train,desert,seg_train/desert/Desert-Train (501).jpeg
+8232cec4bb6073b19a6b4333a4ed68b1,train,desert,seg_train/desert/Desert-Train (937).jpeg
+82f39b76c8be3f452011a4f7b009b212,train,desert,seg_train/desert/Desert-Train (1456).jpeg
+82f39b76c8be3f452011a4f7b009b212,train,desert,seg_train/desert/Desert-Train (1864).jpeg
+8312c33d0d13a128139af1eea52dfe60,train,desert,seg_train/desert/Desert-Train (244).jpeg
+8312c33d0d13a128139af1eea52dfe60,train,desert,seg_train/desert/Desert-Train (733).jpeg
+8b3032db61aa5eb78409d79d3ca15201,train,desert,seg_train/desert/Desert-Train (556).jpeg
+8b3032db61aa5eb78409d79d3ca15201,train,desert,seg_train/desert/Desert-Train (771).jpeg
+8e2df4a83f3d59906854f5800961bc93,train,desert,seg_train/desert/Desert-Train (1136).jpeg
+8e2df4a83f3d59906854f5800961bc93,train,desert,seg_train/desert/Desert-Train (515).jpeg
+91c1fbeb579c705b0303c253da95d54b,test,desert,seg_test/desert/Desert-Test (1).jpeg
+91c1fbeb579c705b0303c253da95d54b,train,desert,seg_train/desert/Desert-Train (949).jpeg
+9638ed015d3b5acd69e8f4123ffe8674,train,buildings,seg_train/buildings/4551.jpg
+9638ed015d3b5acd69e8f4123ffe8674,train,street,seg_train/street/1495.jpg
+9bb7d3959a5c11d292a7bb6b31a82a47,test,desert,seg_test/desert/Desert-Test (58).jpeg
+9bb7d3959a5c11d292a7bb6b31a82a47,train,desert,seg_train/desert/Desert-Train (1992).jpeg
+9c5514e75799bef4438db475d08fe7db,test,desert,seg_test/desert/Desert-Test (24).jpeg
+9c5514e75799bef4438db475d08fe7db,train,desert,seg_train/desert/Desert-Train (1880).jpeg
+a687bd9f1e8ff567fb44e5ea081cb1ee,train,forest,seg_train/forest/8688.jpg
+a687bd9f1e8ff567fb44e5ea081cb1ee,train,forest,seg_train/forest/8689.jpg
+a73e9aff1e70c0d912c9683b30cca6e5,train,desert,seg_train/desert/Desert-Train (328).jpeg
+a73e9aff1e70c0d912c9683b30cca6e5,train,desert,seg_train/desert/Desert-Train (726).jpeg
+a878cdfd9de29964fb3a84e8dacd7034,train,street,seg_train/street/3492.jpg
+a878cdfd9de29964fb3a84e8dacd7034,train,street,seg_train/street/373.jpg
+afcea7dffdb0848ef96e147bab73865f,train,desert,seg_train/desert/Desert-Train (139).jpeg
+afcea7dffdb0848ef96e147bab73865f,train,desert,seg_train/desert/Desert-Train (477).jpeg
+b15b31fe6120fabdb39f048e14f02b95,train,desert,seg_train/desert/Desert-Train (397).jpeg
+b15b31fe6120fabdb39f048e14f02b95,train,desert,seg_train/desert/Desert-Train (742).jpeg
+b1d681429db12d50c411d0dee7877a60,train,forest,seg_train/forest/15657.jpg
+b1d681429db12d50c411d0dee7877a60,train,forest,seg_train/forest/18807.jpg
+b4096754a97378feb3b1f7d7eecf5442,train,desert,seg_train/desert/Desert-Train (298).jpeg
+b4096754a97378feb3b1f7d7eecf5442,train,desert,seg_train/desert/Desert-Train (611).jpeg
+b4a9bf49d785a94ce17fee5668b29897,train,desert,seg_train/desert/Desert-Train (420).jpeg
+b4a9bf49d785a94ce17fee5668b29897,train,desert,seg_train/desert/Desert-Train (875).jpeg
+b5273eed68a692fcde850935f210b5e4,test,desert,seg_test/desert/Desert-Valid (3).jpeg
+b5273eed68a692fcde850935f210b5e4,train,desert,seg_train/desert/Desert-Train (968).jpeg
+bd01397f1ce438685add3fc2797599e1,test,glacier,seg_test/glacier/21469.jpg
+bd01397f1ce438685add3fc2797599e1,train,mountain,seg_train/mountain/14341.jpg
+bf1857d0398d2613984d1d3b085ffabe,test,desert,seg_test/desert/Desert-Valid (54).jpeg
+bf1857d0398d2613984d1d3b085ffabe,train,desert,seg_train/desert/Desert-Train (500).jpeg
+c04ac7ba3ea0c9adfd96548471757443,train,desert,seg_train/desert/Desert-Train (1863).jpeg
+c04ac7ba3ea0c9adfd96548471757443,train,desert,seg_train/desert/Desert-Train (996).jpeg
+c284e759c226ccb1c30c333b698b121a,train,desert,seg_train/desert/Desert-Train (1218).jpeg
+c284e759c226ccb1c30c333b698b121a,train,desert,seg_train/desert/Desert-Train (516).jpeg
+c3f019c19c210d24461bbb8a247a101e,test,buildings,seg_test/buildings/20805.jpg
+c3f019c19c210d24461bbb8a247a101e,train,street,seg_train/street/10408.jpg
+c6623cfc0bb850aaa801788dec73d29a,train,desert,seg_train/desert/Desert-Train (381).jpeg
+c6623cfc0bb850aaa801788dec73d29a,train,desert,seg_train/desert/Desert-Train (961).jpeg
+c813e048b914d2b0b3ceb34590f57516,test,desert,seg_test/desert/Desert-Test (27).jpeg
+c813e048b914d2b0b3ceb34590f57516,train,desert,seg_train/desert/Desert-Train (351).jpeg
+c8738bad194cba6e4d4e6bb21e110d8f,train,desert,seg_train/desert/Desert-Train (368).jpeg
+c8738bad194cba6e4d4e6bb21e110d8f,train,desert,seg_train/desert/Desert-Train (967).jpeg
+c8e1dbe158ba8a949a92cc19c3061674,train,desert,seg_train/desert/Desert-Train (544).jpeg
+c8e1dbe158ba8a949a92cc19c3061674,train,desert,seg_train/desert/Desert-Train (917).jpeg
+c9524f5f26884f1d771c4392580da0a6,train,desert,seg_train/desert/Desert-Train (161).jpeg
+c9524f5f26884f1d771c4392580da0a6,train,desert,seg_train/desert/Desert-Train (873).jpeg
+ca18766b8b0878a269aae5a4d9ca3748,test,desert,seg_test/desert/Desert-Test (69).jpeg
+ca18766b8b0878a269aae5a4d9ca3748,train,desert,seg_train/desert/Desert-Train (105).jpeg
+dbed042ce7656ea1405a5ceae961854b,train,glacier,seg_train/glacier/19319.jpg
+dbed042ce7656ea1405a5ceae961854b,train,mountain,seg_train/mountain/6518.jpg
+dd14c1f737ede5c91dd015b8f5418511,test,desert,seg_test/desert/Desert-Test (11).jpeg
+dd14c1f737ede5c91dd015b8f5418511,train,desert,seg_train/desert/Desert-Train (639).jpeg
+dd14c1f737ede5c91dd015b8f5418511,train,desert,seg_train/desert/Desert-Train (731).jpeg
+df2ae9d306dfdc54c77e7809983df706,train,desert,seg_train/desert/Desert-Train (14).jpeg
+df2ae9d306dfdc54c77e7809983df706,train,desert,seg_train/desert/Desert-Train (827).jpeg
+df643baaba2cb05f61c38ff9c55bfa62,train,buildings,seg_train/buildings/9769.jpg
+df643baaba2cb05f61c38ff9c55bfa62,train,street,seg_train/street/7293.jpg
+e019d8519086b4c70ff0f98b79b3b6ce,train,desert,seg_train/desert/Desert-Train (439).jpeg
+e019d8519086b4c70ff0f98b79b3b6ce,train,desert,seg_train/desert/Desert-Train (725).jpeg
+e320e5d1f867d3c79eed53ce0c9d869e,train,desert,seg_train/desert/Desert-Train (127).jpeg
+e320e5d1f867d3c79eed53ce0c9d869e,train,desert,seg_train/desert/Desert-Train (866).jpeg
+e35422f9f4bb6766de043369d2dd845d,train,desert,seg_train/desert/Desert-Train (367).jpeg
+e35422f9f4bb6766de043369d2dd845d,train,desert,seg_train/desert/Desert-Train (559).jpeg
+e91f54e4f74ab1c65f3a008c2e31c844,test,desert,seg_test/desert/Desert-Test (52).jpeg
+e91f54e4f74ab1c65f3a008c2e31c844,train,desert,seg_train/desert/Desert-Train (1142).jpeg
+eb23b1e185bdcdef9aabb9863d295a7e,train,glacier,seg_train/glacier/16044.jpg
+eb23b1e185bdcdef9aabb9863d295a7e,train,mountain,seg_train/mountain/17775.jpg
+eeab7c580204f9d5c7df9941e491e1a6,train,glacier,seg_train/glacier/8608.jpg
+eeab7c580204f9d5c7df9941e491e1a6,train,mountain,seg_train/mountain/19959.jpg
+f5082d9ebbec582e43556a20db2fd636,train,desert,seg_train/desert/Desert-Train (1646).jpeg
+f5082d9ebbec582e43556a20db2fd636,train,desert,seg_train/desert/Desert-Train (67).jpeg
+f61a8e94bdaf37db3a101cfedf9c5e79,test,desert,seg_test/desert/Desert-Valid (8).jpeg
+f61a8e94bdaf37db3a101cfedf9c5e79,train,desert,seg_train/desert/Desert-Train (1851).jpeg
+f6f600815ca87a4f7cecd5d198270cbc,test,desert,seg_test/desert/Desert-Test (15).jpeg
+f6f600815ca87a4f7cecd5d198270cbc,train,desert,seg_train/desert/Desert-Train (1862).jpeg
+f9974ca94dd19bdf6676215131ca5648,train,desert,seg_train/desert/Desert-Train (108).jpeg
+f9974ca94dd19bdf6676215131ca5648,train,desert,seg_train/desert/Desert-Train (293).jpeg
+f9974ca94dd19bdf6676215131ca5648,train,desert,seg_train/desert/Desert-Train (881).jpeg
+fa0fa6820c9bc2e534e0ae3f6579445f,train,desert,seg_train/desert/Desert-Train (169).jpeg
+fa0fa6820c9bc2e534e0ae3f6579445f,train,desert,seg_train/desert/Desert-Train (964).jpeg

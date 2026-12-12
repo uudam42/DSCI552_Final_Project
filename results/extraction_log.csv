@@ -1,0 +1,8 @@
+cls,zip,images,written,already_present,ignored_entries
+buildings,seg_train/buildings.zip,2191,0,2191,0
+desert,seg_train/desert.zip,2000,0,2000,0
+forest,seg_train/forest.zip,2271,0,2271,0
+glacier,seg_train/glacier.zip,2404,0,2404,0
+mountain,seg_train/mountain.zip,2512,0,2512,0
+sea,seg_train/sea.zip,2274,0,2274,0
+street,seg_train/street.zip,2382,0,2382,0

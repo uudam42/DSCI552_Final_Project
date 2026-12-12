@@ -1,0 +1,12 @@
+{
+  "model": "EfficientNetB0",
+  "epochs_completed": 30,
+  "best_epoch": 20,
+  "best_val_error": 0.07569599151611328,
+  "best_val_loss": 0.2558363378047943,
+  "train_seconds": 30209.85124516487,
+  "finished": true,
+  "stop_reason": "early_stopping (no improvement for 10 epochs after epoch 20)",
+  "backbone_fingerprint_imagenet": "72c2bfe2086c30837c186da7ab9bc073948ccec5d68415074e7f1ca0ad077775",
+  "resumed_at_epochs": []
+}

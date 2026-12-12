@@ -1,0 +1,45 @@
+# Original dataset (not submitted) and course materials
+Data/
+*.pdf
+
+# Generated data, image caches and model weights
+data_prepared/
+*.npz
+checkpoints/**/*.keras
+checkpoints/_smoke/
+
+# Smoke-test outputs, console logs and local archives
+results/*_smoke/
+results/*_smoke.csv
+logs/*smoke*
+logs/*.out
+dist/
+*.zip
+*.html
+
+# Python and Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and tokens
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+*.token
+
+# Editors, OS files, scratchpads and assistant transcripts
+.DS_Store
+.vscode/
+.idea/
+scratchpad/
+.claude/
+*.jsonl

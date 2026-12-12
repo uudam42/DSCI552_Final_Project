@@ -1,0 +1,33 @@
+2026-12-11 01:46:12 INFO train.EfficientNetB0: EfficientNetB0: 12784 training / 3197 validation images, batch size 5
+2026-12-11 01:46:14 INFO train.EfficientNetB0: Built EfficientNetB0: {'model': 'EfficientNetB0', 'feature_dim': 1280, 'total_params': 4063658, 'trainable_params': 11527, 'non_trainable_params': 4052131, 'backbone_params': 4049571, 'backbone_trainable_params': 0, 'head_trainable_params': 11527, 'head_non_trainable_params': 2560}
+2026-12-11 01:47:34 INFO train.EfficientNetB0: epoch 1: train_err=0.2031 val_err=0.1054 val_loss=0.3399 clean_train_err=0.0975 best=1 (0.1054) 80s  <- saved best
+2026-12-11 01:48:49 INFO train.EfficientNetB0: epoch 2: train_err=0.1722 val_err=0.0970 val_loss=0.2969 clean_train_err=0.0818 best=2 (0.0970) 75s  <- saved best
+2026-12-11 01:50:05 INFO train.EfficientNetB0: epoch 3: train_err=0.1630 val_err=0.0910 val_loss=0.2968 clean_train_err=0.0839 best=3 (0.0910) 75s  <- saved best
+2026-12-11 01:51:21 INFO train.EfficientNetB0: epoch 4: train_err=0.1635 val_err=0.0998 val_loss=0.3347 clean_train_err=0.0885 best=3 (0.0910) 76s
+2026-12-11 01:52:37 INFO train.EfficientNetB0: epoch 5: train_err=0.1589 val_err=0.0888 val_loss=0.3241 clean_train_err=0.0781 best=5 (0.0888) 76s  <- saved best
+2026-12-11 01:53:52 INFO train.EfficientNetB0: epoch 6: train_err=0.1580 val_err=0.0926 val_loss=0.3235 clean_train_err=0.0857 best=5 (0.0888) 75s
+2026-12-11 02:08:07 INFO train.EfficientNetB0: epoch 7: train_err=0.1580 val_err=0.0851 val_loss=0.2920 clean_train_err=0.0780 best=7 (0.0851) 855s  <- saved best
+2026-12-11 02:26:10 INFO train.EfficientNetB0: epoch 8: train_err=0.1494 val_err=0.0891 val_loss=0.2928 clean_train_err=0.0792 best=7 (0.0851) 1082s
+2026-12-11 02:50:21 INFO train.EfficientNetB0: epoch 9: train_err=0.1567 val_err=0.0988 val_loss=0.3068 clean_train_err=0.0853 best=7 (0.0851) 1451s
+2026-12-11 03:07:00 INFO train.EfficientNetB0: epoch 10: train_err=0.1571 val_err=0.0807 val_loss=0.2747 clean_train_err=0.0788 best=10 (0.0807) 999s  <- saved best
+2026-12-11 03:37:14 INFO train.EfficientNetB0: epoch 11: train_err=0.1492 val_err=0.0891 val_loss=0.2866 clean_train_err=0.0804 best=10 (0.0807) 1813s
+2026-12-11 03:53:44 INFO train.EfficientNetB0: epoch 12: train_err=0.1489 val_err=0.0816 val_loss=0.2645 clean_train_err=0.0742 best=10 (0.0807) 990s
+2026-12-11 04:12:01 INFO train.EfficientNetB0: epoch 13: train_err=0.1505 val_err=0.0826 val_loss=0.2713 clean_train_err=0.0757 best=10 (0.0807) 1096s
+2026-12-11 04:29:50 INFO train.EfficientNetB0: epoch 14: train_err=0.1521 val_err=0.0942 val_loss=0.2960 clean_train_err=0.0804 best=10 (0.0807) 1069s
+2026-12-11 05:02:37 INFO train.EfficientNetB0: epoch 15: train_err=0.1499 val_err=0.0970 val_loss=0.3188 clean_train_err=0.0911 best=10 (0.0807) 1967s
+2026-12-11 05:21:19 INFO train.EfficientNetB0: epoch 16: train_err=0.1507 val_err=0.1007 val_loss=0.3040 clean_train_err=0.0864 best=10 (0.0807) 1122s
+2026-12-11 05:55:52 INFO train.EfficientNetB0: epoch 17: train_err=0.1496 val_err=0.0863 val_loss=0.2836 clean_train_err=0.0780 best=10 (0.0807) 2073s
+2026-12-11 06:27:37 INFO train.EfficientNetB0: epoch 18: train_err=0.1473 val_err=0.0826 val_loss=0.2642 clean_train_err=0.0720 best=10 (0.0807) 1904s
+2026-12-11 06:44:33 INFO train.EfficientNetB0: epoch 19: train_err=0.1447 val_err=0.0798 val_loss=0.2635 clean_train_err=0.0694 best=19 (0.0798) 1017s  <- saved best
+2026-12-11 07:15:47 INFO train.EfficientNetB0: epoch 20: train_err=0.1514 val_err=0.0757 val_loss=0.2558 clean_train_err=0.0714 best=20 (0.0757) 1874s  <- saved best
+2026-12-11 07:31:30 INFO train.EfficientNetB0: epoch 21: train_err=0.1503 val_err=0.0845 val_loss=0.2716 clean_train_err=0.0751 best=20 (0.0757) 943s
+2026-12-11 07:47:39 INFO train.EfficientNetB0: epoch 22: train_err=0.1480 val_err=0.0845 val_loss=0.2709 clean_train_err=0.0751 best=20 (0.0757) 968s
+2026-12-11 07:49:43 INFO train.EfficientNetB0: epoch 23: train_err=0.1502 val_err=0.0857 val_loss=0.2725 clean_train_err=0.0761 best=20 (0.0757) 124s
+2026-12-11 08:22:35 INFO train.EfficientNetB0: epoch 24: train_err=0.1435 val_err=0.0841 val_loss=0.2701 clean_train_err=0.0770 best=20 (0.0757) 1973s
+2026-12-11 08:31:30 INFO train.EfficientNetB0: epoch 25: train_err=0.1494 val_err=0.0820 val_loss=0.2537 clean_train_err=0.0724 best=20 (0.0757) 534s
+2026-12-11 08:32:44 INFO train.EfficientNetB0: epoch 26: train_err=0.1429 val_err=0.0845 val_loss=0.2646 clean_train_err=0.0753 best=20 (0.0757) 74s
+2026-12-11 08:50:27 INFO train.EfficientNetB0: epoch 27: train_err=0.1463 val_err=0.0870 val_loss=0.2711 clean_train_err=0.0769 best=20 (0.0757) 1063s
+2026-12-11 09:23:14 INFO train.EfficientNetB0: epoch 28: train_err=0.1435 val_err=0.0854 val_loss=0.2671 clean_train_err=0.0766 best=20 (0.0757) 1967s
+2026-12-11 09:50:50 INFO train.EfficientNetB0: epoch 29: train_err=0.1428 val_err=0.0813 val_loss=0.2670 clean_train_err=0.0753 best=20 (0.0757) 1656s
+2026-12-11 10:09:49 INFO train.EfficientNetB0: epoch 30: train_err=0.1389 val_err=0.0785 val_loss=0.2574 clean_train_err=0.0714 best=20 (0.0757) 1139s
+2026-12-11 10:09:50 INFO train.EfficientNetB0: Finished EfficientNetB0: 30 epochs, best epoch 20, best val error 0.0757, 503.5 min, backbone unchanged
