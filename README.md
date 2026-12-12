@@ -9,14 +9,18 @@ If GitHub does not display it, open it on
 
 ## Setup
 
+The notebook needs **Python 3.12**: TensorFlow 2.18 has no packages for Python 3.13 or later. From the repository
+folder:
+
 ```bash
-python3.12 -m venv .venv
-source .venv/bin/activate
+python3.12 -m venv .venv                # or: conda create -n dsci552 python=3.12 && conda activate dsci552
+source .venv/bin/activate               # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
+jupyter notebook notebook/Agudanmu_Fnu_Final_Project.ipynb
 ```
 
-`tensorflow-metal` is installed only on Apple-silicon Macs. On first use, Keras downloads the ImageNet weights
-(about 820 MB).
+In VS Code or another editor, select this Python 3.12 environment as the notebook kernel. `tensorflow-metal` is
+installed only on Apple-silicon Macs. On first use, Keras downloads the ImageNet weights (about 820 MB).
 
 ## Dataset and `DATA_DIR`
 
